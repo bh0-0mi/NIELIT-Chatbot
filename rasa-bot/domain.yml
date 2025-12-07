@@ -1,0 +1,194 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - bot_challenge
+  - affirm
+  - deny
+  - thank
+  - out_of_scope
+  - nlu_fallback
+  - ask_admission
+  - ask_fee_details
+  - ask_available_courses
+  - ask_course_selection
+  - ask_course_comparison
+  - ask_course_benefits
+  - ask_course_scope
+  - ask_course_mode
+  - ask_course_duration
+  - ask_course_schedule
+  - ask_certification
+  # CCC Intents
+  - ask_ccc_about
+  - ask_ccc_eligibility
+  - ask_ccc_duration
+  - ask_ccc_syllabus
+  - ask_ccc_detailed_syllabus
+  - ask_ccc_topic_details
+  - ask_ccc_exam
+  - ask_ccc_certification
+  - ask_ccc_study_material
+  - ask_ccc_fee
+  - ask_ccc_registration_fee
+  - ask_ccc_exam_fee
+  - ask_ccc_complete_fee
+  - ask_ccc_certificate_validity
+  - ask_ccc_job_roles
+  # O Level Intents
+  - ask_olevel_about
+  - ask_olevel_eligibility
+  - ask_olevel_duration
+  - ask_olevel_syllabus
+  - ask_olevel_detailed_syllabus
+  - ask_olevel_topic_details
+  - ask_olevel_exam
+  - ask_olevel_certification
+  - ask_olevel_study_material
+  - ask_olevel_fee
+  - ask_olevel_registration_fee
+  - ask_olevel_examination_fee
+  - ask_olevel_complete_fee
+  - ask_olevel_certificate_validity
+  - ask_olevel_job_roles
+
+responses:
+  utter_greet:
+    - text: "Hello! Welcome to NIELIT. How can I assist you with our courses today?"
+
+  utter_goodbye:
+    - text: "Goodbye! Have a great day ahead."
+
+  utter_iamabot:
+    - text: "I am a bot, powered by Rasa."
+
+  utter_nlu_fallback:
+    - text: "I'm sorry, I didn't quite understand that. Could you rephrase your query?"
+
+  # --- General Course Responses ---
+  utter_ask_available_courses:
+    - text: "We offer various digital literacy and professional courses, most notably CCC (Course on Computer Concepts) and 'O' Level."
+
+  utter_ask_choose_course:
+    - text: "If you are a beginner, CCC is great for basic IT literacy. If you want a career in IT/Programming, the 'O' Level diploma is recommended."
+
+  utter_ask_course_comparison:
+    - text: "CCC is a short-term certificate course (80 hours), whereas 'O' Level is a one-year foundation diploma equivalent to a government-recognized diploma."
+
+  utter_ask_course_benefits:
+    - text: "These courses are recognized by the Government of India and are often mandatory for various state and central government jobs."
+
+  utter_ask_course_scope:
+    - text: "Completing these courses opens opportunities in government clerk positions, data entry, IT assistant roles, and basic web development."
+
+  utter_ask_course_mode:
+    - text: "Courses are generally offered in both direct (self-study) and institute-based modes. Exams are conducted by NIELIT."
+
+  utter_ask_admission:
+    - text: "You can apply online via the NIELIT Student Portal (student.nielit.gov.in) or join through an accredited institute."
+
+  utter_ask_certification:
+    - text: "Certificates are issued digitally by NIELIT after successful completion of the exam and can be downloaded from their portal."
+
+  utter_ask_course_duration:
+    - text: "CCC is 80 hours. O Level is 1 year (approx 520 hours)."
+
+  utter_ask_course_schedule:
+    - text: "Classes follow the academic calendar of the respective accredited institute. Exams are typically held twice a year."
+
+  # --- CCC Responses ---
+  utter_ask_ccc_about:
+    - text: "The Course on Computer Concepts (CCC) is designed to impart basic IT literacy to the common man."
+
+  utter_ask_ccc_eligibility:
+    - text: "There is no minimum qualification required for applying to the CCC course."
+
+  utter_ask_ccc_duration:
+    - text: "The total duration of the CCC course is 80 hours."
+
+  utter_ask_ccc_syllabus:
+    - text: "The CCC syllabus covers Introduction to Computers, GUI Operating Systems, Word Processing, Spreadsheets, Internet, and Digital Financial Tools."
+
+  utter_ask_ccc_detailed_syllabus:
+    - text: "You can view or download the detailed CCC syllabus from the NIELIT website under the 'Courses' section."
+
+  utter_ask_ccc_fee:
+    - text: "The examination fee for CCC is approximately Rs 500.00 + Service Tax."
+
+  utter_ask_ccc_registration_fee:
+    - text: "For direct candidates, the registration is part of the exam form fee. Institutes may charge additional tuition fees."
+
+  utter_ask_ccc_exam_fee:
+    - text: "The CCC Exam fee is Rs 500.00 plus applicable taxes."
+
+  utter_ask_ccc_complete_fee:
+    - text: "If applying directly, it costs around Rs 500 + taxes. If joining an institute, they may charge tuition fees ranging from Rs 2000 to Rs 4000."
+
+  utter_ask_ccc_exam:
+    - text: "The CCC exam is an online-based objective type test conducted every month."
+
+  utter_ask_ccc_certificate_validity:
+    - text: "The CCC certificate is valid for a lifetime."
+  
+  utter_ask_ccc_certification:
+    - text: "Yes, you receive a digitally signed certificate from NIELIT after passing the CCC exam."
+
+  utter_ask_ccc_study_material:
+    - text: "E-content and study material for CCC are available on the NIELIT student portal."
+
+  utter_ask_ccc_topic_details:
+    - text: "The course covers 8 chapters ranging from basics of computers to communication and collaboration."
+
+  utter_ask_ccc_job_roles:
+    - text: "After CCC, you can apply for jobs like Computer Operator, Data Entry Operator, and Social Media Assistant."
+
+  # --- O Level Responses ---
+  utter_ask_olevel_about:
+    - text: "The 'O' Level course is equivalent to a Foundation Level Course in Computer Applications."
+
+  utter_ask_olevel_eligibility:
+    - text: "10+2 (High School) or ITI Certificate is required for O Level registration."
+
+  utter_ask_olevel_duration:
+    - text: "The 'O' Level course duration is 1 year (Two Semesters)."
+
+  utter_ask_olevel_syllabus:
+    - text: "O Level consists of 4 modules: IT Tools, Web Designing, Python Programming, and IoT (Internet of Things)."
+
+  utter_ask_olevel_detailed_syllabus:
+    - text: "The detailed syllabus for all 4 modules (M1-R5 to M4-R5) is available on nielit.gov.in."
+
+  utter_ask_olevel_fee:
+    - text: "Registration fee is Rs 500. Exam fee is Rs 1000 per theory paper and Rs 100 per practical paper."
+
+  utter_ask_olevel_registration_fee:
+    - text: "The one-time registration fee for O Level is Rs 500/-."
+
+  utter_ask_olevel_examination_fee:
+    - text: "You need to pay Rs 1000 per theory module and Rs 100 for practicals + processing charges."
+
+  utter_ask_olevel_complete_fee:
+    - text: "Total government fees are approx Rs 5000 (Reg + 4 Exams + Projects). Institute tuition fees are extra."
+
+  utter_ask_olevel_exam:
+    - text: "O Level exams are held twice a year, typically in January and July."
+
+  utter_ask_olevel_certificate_validity:
+    - text: "The O Level certificate is recognized by the government for employment purposes."
+
+  utter_ask_olevel_certification:
+    - text: "Yes, successful candidates are awarded the 'O' Level certificate by NIELIT, which is widely recognized."
+
+  utter_ask_olevel_study_material:
+    - text: "NIELIT provides standard books and online e-content for all O Level modules."
+
+  utter_ask_olevel_topic_details:
+    - text: "It covers in-depth topics like Python Programming, IoT Architecture, HTML/CSS, and Network Basics."
+
+  utter_ask_olevel_job_roles:
+    - text: "Career roles include Web Designer, User Interface (UI) Designer, IoT Application Integrator, and Teaching Assistant."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

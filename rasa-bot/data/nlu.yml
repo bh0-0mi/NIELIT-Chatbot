@@ -1,0 +1,364 @@
+version: "3.1"
+
+nlu:
+# Basic intents
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - good afternoon
+    - namaste
+    - hi there
+    - greetings
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - नमस्ते
+    - नमस्कार
+    - शुभ प्रभात
+    - शुभ संध्या
+    - कैसे हैं आप?
+    - हाय
+    - हेलो
+    - सुप्रभात
+    - सुसंध्या
+    - आप कैसे हैं?
+    - कैसा चल रहा है?
+    - कैसी चल रही है पढ़ाई?
+    - कैसा चल रहा है कोर्स?
+    - कैसा चल रहा है प्रोजेक्ट?
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you around
+    - see you later
+    - thanks bye
+    - bye bye
+    - thank you goodbye
+    - that's all goodbye
+    - ok bye
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - catch you later
+    - have a nice day
+    - अलविदा
+    - फिर मिलेंगे
+    - बाद में मिलते हैं
+    - धन्यवाद, अलविदा
+    - शुभ रात्रि
+    - अच्छा, मैं जा रहा हूं
+    - अच्छा, मैं जा रही हूं
+    - फिर बात करेंगे
+    - अब मैं जाता हूं
+    - अब मैं जाती हूं
+    - आपसे बात करके अच्छा लगा
+    - मैं अब जा रहा हूं, धन्यवाद
+    - मैं अब जा रही हूं, धन्यवाद
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
+    - are you real?
+    - are you artificial?
+    - are you a robot?
+    - are you automated?
+    - are you a chatbot?
+    - are you a virtual assistant?
+    - क्या आप एक बॉट हैं?
+    - क्या आप एक रोबोट हैं?
+    - क्या मैं एक मशीन से बात कर रहा हूं?
+    - क्या आप असली हैं?
+    - क्या आप एक वर्चुअल असिस्टेंट हैं?
+    - क्या आप एक चैटबॉट हैं?
+    - क्या आप एक प्रोग्राम हैं?
+    - क्या आप एक कंप्यूटर प्रोग्राम हैं?
+    - क्या आप एक AI हैं?
+    - क्या आप एक आर्टिफिशियल इंटेलिजेंस हैं?
+
+- intent: ask_available_courses
+  examples: |
+    - what courses do you offer?
+    - tell me about your courses
+    - what can I study here?
+    - what courses are available?
+    - show me the course list
+    - what programs do you have?
+    - which courses can I take?
+    - what training programs are available?
+    - list all courses
+    - course information please
+    - आप कौन से कोर्स ऑफर करते हैं?
+    - कौन से कोर्स उपलब्ध हैं?
+    - मैं यहां क्या पढ़ सकता हूं?
+    - मैं यहां क्या पढ़ सकती हूं?
+    - कोर्स की जानकारी दीजिए
+    - कौन से प्रोग्राम हैं?
+    - कौन से ट्रेनिंग प्रोग्राम हैं?
+    - सभी कोर्स की लिस्ट दिखाइए
+    - मुझे कोर्स की जानकारी चाहिए
+    - कौन से कोर्स कर सकते हैं?
+    - क्या आप CCC कोर्स ऑफर करते हैं?
+    - क्या O Level कोर्स उपलब्ध है?
+    - मुझे कंप्यूटर कोर्स की जानकारी चाहिए
+    - मुझे IT कोर्स की जानकारी चाहिए
+    - मुझे प्रोग्रामिंग कोर्स की जानकारी चाहिए
+
+- intent: ask_course_selection
+  examples: |
+    - help me choose a course
+    - which course should I take?
+    - I'm confused about which course to select
+    - what course would be best for me?
+    - can you help me decide between courses?
+    - I need guidance in selecting a course
+    - suggest me a course
+    - what do you recommend?
+    - course recommendation please
+    - which program should I enroll in?
+    - मुझे कोर्स चुनने में मदद करें
+    - मैं कौन सा कोर्स करूं?
+    - मैं कौन सा कोर्स चुनूं?
+    - मेरे लिए कौन सा कोर्स बेहतर होगा?
+    - मुझे कोर्स चुनने में मदद चाहिए
+    - मुझे कोर्स सुझाइए
+    - आप क्या सुझाव देंगे?
+    - मुझे कोर्स रेकमेंडेशन चाहिए
+    - मैं कौन से प्रोग्राम में एडमिशन लूं?
+    - मैं शुरुआत करने वाला हूं, क्या करूं?
+    - मुझे बेसिक कंप्यूटर नॉलेज है, क्या करूं?
+    - मुझे एडवांस्ड कोर्स करना है
+    - मुझे प्रोग्रामिंग सीखनी है
+    - मुझे वेब डेवलपमेंट सीखना है
+    - मुझे IT में करियर बनाना है
+
+- intent: thank
+  examples: |
+    - thanks
+    - thank you
+    - thanks a lot
+    - thank you very much
+    - thanks for the help
+    - thank you for your help
+    - धन्यवाद
+    - शुक्रिया
+    - बहुत धन्यवाद
+    - आपकी मदद के लिए धन्यवाद
+    - आपकी सहायता के लिए शुक्रिया
+
+- intent: deny
+  examples: |
+    - no
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+    - नहीं
+    - नहीं, धन्यवाद
+    - मुझे नहीं चाहिए
+    - नहीं, यह नहीं चाहिए
+
+- intent: affirm
+  examples: |
+    - yes
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+    - हाँ
+    - हां
+    - बिल्कुल
+    - जी हाँ
+    - सही है
+    - ठीक है
+
+- intent: out_of_scope
+  examples: |
+    - I want to order a pizza
+    - What's the weather like?
+    - Book a flight
+    - मुझे पिज़्ज़ा ऑर्डर करना है
+    - मौसम कैसा है?
+    - फ्लाइट बुक करें
+
+# CCC Course Intents
+- intent: ask_ccc_about
+  examples: |
+    - what is CCC?
+    - tell me about the CCC course
+
+- intent: ask_ccc_eligibility
+  examples: |
+    - who can apply for CCC?
+    - eligibility for CCC?
+
+- intent: ask_ccc_duration
+  examples: |
+    - how long is the CCC course?
+    - CCC course duration?
+
+- intent: ask_ccc_syllabus
+  examples: |
+    - give me an overview of CCC syllabus
+    - what topics are covered in CCC?
+
+- intent: ask_ccc_detailed_syllabus
+  examples: |
+    - give me the detailed syllabus of CCC
+    - what are all the topics in CCC?
+    - show me complete CCC syllabus
+    - detailed breakdown of CCC course
+    - tell me all modules in CCC
+    - what are the subjects in CCC?
+    - list all topics covered in CCC
+    - show me the full syllabus of CCC
+    - what will I learn in CCC course?
+    - give me complete course content of CCC
+
+- intent: ask_ccc_topic_details
+  examples: |
+    - what topics are in module 1 of CCC?
+    - breakdown of CCC modules
+
+- intent: ask_ccc_exam
+  examples: |
+    - how is the CCC exam conducted?
+    - is CCC exam online?
+
+- intent: ask_ccc_certification
+  examples: |
+    - do I get a certificate after CCC?
+    - CCC certification details?
+
+- intent: ask_ccc_study_material
+  examples: |
+    - provide CCC study material
+    - CCC books or resources?
+
+- intent: ask_ccc_fee
+  examples: |
+    - CCC course fee?
+    - how much is the CCC exam fee?
+
+- intent: ask_ccc_registration_fee
+  examples: |
+    - what is CCC registration fee?
+    - how much is the registration fee for CCC?
+    - CCC registration cost?
+    - registration charges for CCC
+
+- intent: ask_ccc_exam_fee
+  examples: |
+    - what is CCC examination fee?
+    - how much is the exam fee for CCC?
+    - CCC exam charges?
+    - examination cost for CCC
+
+- intent: ask_ccc_complete_fee
+  examples: |
+    - what is the complete fee structure for CCC?
+    - total cost of CCC course
+    - overall CCC fees
+    - complete fee breakdown for CCC
+    - all fees for CCC course
+    - total charges for CCC
+    - what are all the fees for CCC?
+    - CCC fee structure
+
+# O Level Course Intents
+- intent: ask_olevel_about
+  examples: |
+    - what is the O Level course?
+    - tell me about O Level
+
+- intent: ask_olevel_eligibility
+  examples: |
+    - who can apply for O Level?
+    - eligibility for O Level?
+
+- intent: ask_olevel_duration
+  examples: |
+    - how long is O Level course?
+    - O Level course duration?
+
+- intent: ask_olevel_syllabus
+  examples: |
+    - give me an overview of O Level syllabus
+    - what topics are in O Level?
+
+- intent: ask_olevel_detailed_syllabus
+  examples: |
+    - give me the detailed syllabus of O Level
+    - what are all the topics in O Level?
+    - show me complete O Level syllabus
+    - detailed breakdown of O Level course
+    - tell me all modules in O Level
+    - what are the subjects in O Level?
+    - list all topics covered in O Level
+    - show me the full syllabus of O Level
+    - what will I learn in O Level course?
+    - give me complete course content of O Level
+
+- intent: ask_olevel_topic_details
+  examples: |
+    - describe each module in O Level
+    - O Level module-wise breakdown
+
+- intent: ask_olevel_exam
+  examples: |
+    - how is the O Level exam conducted?
+    - O Level exam type?
+
+- intent: ask_olevel_certification
+  examples: |
+    - do I get certificate after O Level?
+    - O Level certificate?
+
+- intent: ask_olevel_study_material
+  examples: |
+    - provide O Level books
+    - study material for O Level?
+
+- intent: ask_olevel_fee
+  examples: |
+    - O Level fee?
+    - how much for O Level course?
+
+- intent: ask_olevel_registration_fee
+  examples: |
+    - what is O Level registration fee?
+    - how much is the registration fee for O Level?
+    - O Level registration cost?
+    - registration charges for O Level
+
+- intent: ask_olevel_examination_fee
+  examples: |
+    - what is O Level examination fee?
+    - how much is the exam fee for O Level?
+    - O Level exam charges?
+    - examination cost for O Level
+
+- intent: ask_olevel_complete_fee
+  examples: |
+    - what is the complete fee structure for O Level?
+    - total cost of O Level course
+    - overall O Level fees
+    - complete fee breakdown of O Level
+    - all fees for O Level course
+    - total charges for O Level
+    - what are all the fees for O Level?
+    - O Level fee structure
+

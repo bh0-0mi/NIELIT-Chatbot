@@ -1,0 +1,84 @@
+version: "3.1"
+nlu:
+- intent: ask_olevel_about
+  examples: |
+    - what is the O Level course?
+    - tell me about O Level
+
+- intent: ask_olevel_eligibility
+  examples: |
+    - who can apply for O Level?
+    - eligibility for O Level?
+
+- intent: ask_olevel_duration
+  examples: |
+    - how long is O Level course?
+    - O Level course duration?
+
+- intent: ask_olevel_syllabus
+  examples: |
+    - give me an overview of O Level syllabus
+    - what topics are in O Level?
+
+- intent: ask_olevel_detailed_syllabus
+  examples: |
+    - give me the detailed syllabus of O Level
+    - what are all the topics in O Level?
+    - show me complete O Level syllabus
+    - detailed breakdown of O Level course
+    - tell me all modules in O Level
+    - what are the subjects in O Level?
+    - list all topics covered in O Level
+    - show me the full syllabus of O Level
+    - what will I learn in O Level course?
+    - give me complete course content of O Level
+
+- intent: ask_olevel_topic_details
+  examples: |
+    - describe each module in O Level
+    - O Level module-wise breakdown
+
+- intent: ask_olevel_exam
+  examples: |
+    - how is the O Level exam conducted?
+    - O Level exam type?
+
+- intent: ask_olevel_certification
+  examples: |
+    - do I get certificate after O Level?
+    - O Level certificate?
+
+- intent: ask_olevel_study_material
+  examples: |
+    - provide O Level books
+    - study material for O Level?
+
+- intent: ask_olevel_fee
+  examples: |
+    - O Level fee?
+    - how much for O Level course?
+
+- intent: ask_olevel_registration_fee
+  examples: |
+    - what is O Level registration fee?
+    - how much is the registration fee for O Level?
+    - O Level registration cost?
+    - registration charges for O Level
+
+- intent: ask_olevel_examination_fee
+  examples: |
+    - what is O Level examination fee?
+    - how much is the exam fee for O Level?
+    - O Level exam charges?
+    - examination cost for O Level
+
+- intent: ask_olevel_complete_fee
+  examples: |
+    - what is the complete fee structure for O Level?
+    - total cost of O Level course
+    - overall O Level fees
+    - complete fee breakdown of O Level
+    - all fees for O Level course
+    - total charges for O Level
+    - what are all the fees for O Level?
+    - O Level fee structure 

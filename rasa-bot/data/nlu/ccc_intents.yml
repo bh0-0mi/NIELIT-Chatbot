@@ -1,0 +1,84 @@
+version: "3.1"
+nlu:
+- intent: ask_ccc_about
+  examples: |
+    - what is CCC?
+    - tell me about the CCC course
+
+- intent: ask_ccc_eligibility
+  examples: |
+    - who can apply for CCC?
+    - eligibility for CCC?
+
+- intent: ask_ccc_duration
+  examples: |
+    - how long is the CCC course?
+    - CCC course duration?
+
+- intent: ask_ccc_syllabus
+  examples: |
+    - give me an overview of CCC syllabus
+    - what topics are covered in CCC?
+
+- intent: ask_ccc_detailed_syllabus
+  examples: |
+    - give me the detailed syllabus of CCC
+    - what are all the topics in CCC?
+    - show me complete CCC syllabus
+    - detailed breakdown of CCC course
+    - tell me all modules in CCC
+    - what are the subjects in CCC?
+    - list all topics covered in CCC
+    - show me the full syllabus of CCC
+    - what will I learn in CCC course?
+    - give me complete course content of CCC
+
+- intent: ask_ccc_topic_details
+  examples: |
+    - what topics are in module 1 of CCC?
+    - breakdown of CCC modules
+
+- intent: ask_ccc_exam
+  examples: |
+    - how is the CCC exam conducted?
+    - is CCC exam online?
+
+- intent: ask_ccc_certification
+  examples: |
+    - do I get a certificate after CCC?
+    - CCC certification details?
+
+- intent: ask_ccc_study_material
+  examples: |
+    - provide CCC study material
+    - CCC books or resources?
+
+- intent: ask_ccc_fee
+  examples: |
+    - CCC course fee?
+    - how much is the CCC exam fee?
+
+- intent: ask_ccc_registration_fee
+  examples: |
+    - what is CCC registration fee?
+    - how much is the registration fee for CCC?
+    - CCC registration cost?
+    - registration charges for CCC
+
+- intent: ask_ccc_exam_fee
+  examples: |
+    - what is CCC examination fee?
+    - how much is the exam fee for CCC?
+    - CCC exam charges?
+    - examination cost for CCC
+
+- intent: ask_ccc_complete_fee
+  examples: |
+    - what is the complete fee structure for CCC?
+    - total cost of CCC course
+    - overall CCC fees
+    - complete fee breakdown for CCC
+    - all fees for CCC course
+    - total charges for CCC
+    - what are all the fees for CCC?
+    - CCC fee structure 

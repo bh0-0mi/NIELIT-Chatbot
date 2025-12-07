@@ -1,0 +1,80 @@
+version: "3.1"
+
+nlu:
+# Teach bot that "CCC level" means CCC
+- intent: ask_ccc_fee
+  examples: |
+    - CCC level fee
+    - CCC fees
+    - fee for CCC level
+    - cost of CCC level
+    - CCC level charges
+
+- intent: ask_ccc_about
+  examples: |
+    - CCC level course
+    - about CCC level
+    - details of CCC level
+    - what is CCC
+    - tell me about CCC
+    - CCC course info
+    - CCC course details
+
+- intent: ask_ccc_duration
+  examples: |
+    - CCC duration
+    - CCC level duration
+    - time for CCC level
+    - how long is CCC
+
+# Add short-form examples for O Level
+- intent: ask_olevel_duration
+  examples: |
+    - O level duration
+    - duration of O level
+    - time for O level
+    - how long is O level
+
+- intent: ask_olevel_fee
+  examples: |
+    - O level fees
+    - O level cost
+    - O level price
+    - charges for O level
+
+- intent: ask_olevel_about
+  examples: |
+    - what is O level
+    - what is O level course
+    - tell me about O level
+    - O level course details
+    - O level info
+    - about O level
+
+- intent: ask_olevel_syllabus
+  examples: |
+    - O level syllabus
+    - syllabus of O level
+    - what is in O level
+    - O level subjects
+
+- intent: ask_ccc_syllabus
+  examples: |
+    - CCC syllabus
+    - syllabus of CCC
+    - what is in CCC
+    - CCC subjects
+
+- intent: ask_olevel_eligibility
+  examples: |
+    - O level eligibility
+    - who can do O level
+    - O level criteria
+    - can I do O level
+
+- intent: ask_ccc_eligibility
+  examples: |
+    - CCC eligibility
+    - who can do CCC
+    - CCC criteria
+    - can I do CCC

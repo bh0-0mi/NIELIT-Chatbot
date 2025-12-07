@@ -1,0 +1,253 @@
+version: "3.1"
+
+nlu:
+# -------------------------------------------------------------------------
+# CCC ROBUSTNESS (Variations, Keywords, Hindi/Hinglish)
+# -------------------------------------------------------------------------
+
+- intent: ask_ccc_about
+  examples: |
+    - what is CCC
+    - CCC kya hai?
+    - tell me about CCC
+    - details of CCC course
+    - CCC computer course details
+    - CCC level course
+    - is CCC a good course?
+    - information regarding CCC
+    - CCC certificate course info
+    - about CCC
+    - CCC ke baare mein batao
+    - computer concepts course
+
+- intent: ask_ccc_fee
+  examples: |
+    - CCC fee
+    - CCC fees
+    - cost of CCC
+    - price for CCC form
+    - CCC registration charges
+    - how much money for CCC?
+    - CCC ki fees kitni hai?
+    - exam fee for CCC
+    - CCC level fee
+    - charges for CCC exam
+    - what is the amount for CCC?
+    - total cost for CCC
+
+- intent: ask_ccc_eligibility
+  examples: |
+    - who can do CCC?
+    - CCC eligibility
+    - qualification for CCC
+    - can 10th pass do CCC?
+    - education required for CCC
+    - CCC ke liye kya qualification chahiye?
+    - is there any age limit for CCC?
+    - can I apply for CCC without 12th?
+    - criteria for CCC admission
+    - eligibility criteria for CCC
+
+- intent: ask_ccc_duration
+  examples: |
+    - CCC duration
+    - how long is CCC course?
+    - time period of CCC
+    - CCC course length
+    - duration of CCC level
+    - kitne time ka course hai CCC?
+    - CCC hours
+    - is CCC 80 hours?
+    - CCC time duration
+
+- intent: ask_ccc_syllabus
+  examples: |
+    - CCC syllabus
+    - what do they teach in CCC?
+    - subjects in CCC
+    - CCC course content
+    - CCC modules
+    - syllabus of CCC exam
+    - CCC mein kya padhate hain?
+    - topics covered in CCC
+    - CCC curriculum
+
+- intent: ask_ccc_exam
+  examples: |
+    - CCC exam pattern
+    - is CCC exam online?
+    - how is CCC exam conducted?
+    - CCC exam mode
+    - CCC paper details
+    - negative marking in CCC?
+    - CCC exam kaise hota hai?
+    - passing marks for CCC
+
+- intent: ask_ccc_job_roles
+  examples: |
+    - jobs after CCC
+    - work after CCC
+    - benefits of CCC course
+    - CCC karke kya job milegi?
+    - career after CCC
+    - is CCC good for govt jobs?
+    - CCC scope
+    - vacancy for CCC holders
+
+# -------------------------------------------------------------------------
+# O LEVEL ROBUSTNESS
+# -------------------------------------------------------------------------
+
+- intent: ask_olevel_about
+  examples: |
+    - what is O level?
+    - O level kya hai?
+    - O level course details
+    - information about O level
+    - DOEACC O level
+    - NIELIT O level info
+    - tell me about O level diploma
+    - O level computer course
+    - 'O' level details
+
+- intent: ask_olevel_fee
+  examples: |
+    - O level fees
+    - O level course cost
+    - price of O level
+    - O level ki fees kitni hai?
+    - total expense for O level
+    - exam fee for O level
+    - registration charges for O level
+    - O level semester fee
+    - how much to pay for O level?
+
+- intent: ask_olevel_eligibility
+  examples: |
+    - who can join O level?
+    - O level eligibility criteria
+    - can 12th pass do O level?
+    - O level qualification
+    - O level ke liye qualification
+    - admission criteria for O level
+    - graduation required for O level?
+    - ITI students O level?
+
+- intent: ask_olevel_duration
+  examples: |
+    - O level duration
+    - how many years for O level?
+    - O level time period
+    - is O level 1 year?
+    - O level course length
+    - kitne saal ka hai O level?
+    - duration of 'O' level
+
+- intent: ask_olevel_syllabus
+  examples: |
+    - O level syllabus
+    - subjects in O level
+    - modules in O level
+    - M1-R5 M2-R5 syllabus
+    - python in O level?
+    - O level mein kaunse subject hain?
+    - O level course content
+    - detailed syllabus of O level
+
+- intent: ask_olevel_job_roles
+  examples: |
+    - jobs after O level
+    - O level career scope
+    - can I become programmer after O level?
+    - O level ke baad job
+    - value of O level certificate
+    - O level job opportunities
+    - government jobs for O level
+
+# -------------------------------------------------------------------------
+# GENERAL & ADMISSION (Crucial for flow)
+# -------------------------------------------------------------------------
+
+- intent: ask_admission
+  examples: |
+    - how to apply?
+    - admission process
+    - how to join NIELIT?
+    - registration process
+    - admission kaise lein?
+    - online apply link
+    - I want to register
+    - enrollment process
+    - how to fill form?
+
+- intent: ask_certification
+  examples: |
+    - when will I get certificate?
+    - download certificate
+    - certificate validity
+    - is the certificate recognized?
+    - certificate kaise milega?
+    - original certificate
+
+- intent: ask_available_courses
+  examples: |
+    - list of courses
+    - which computer courses are available?
+    - best course in NIELIT
+    - what can I learn here?
+    - courses offered
+    - computer courses list
+    - kaun kaun se course hain?
+
+# -------------------------------------------------------------------------
+# MISSING INTENTS (Required by Stories/Rules)
+# -------------------------------------------------------------------------
+
+- intent: ask_course_comparison
+  examples: |
+    - difference between CCC and O Level
+    - compare CCC and O level
+    - which is better CCC or O Level?
+    - CCC vs O Level
+    - O Level vs CCC
+    - difference in syllabus of CCC and O level
+    - should I do CCC or O Level?
+
+- intent: ask_course_benefits
+  examples: |
+    - benefits of NIELIT courses
+    - why should I join NIELIT?
+    - advantage of doing O level
+    - value of CCC certificate
+    - is NIELIT certificate valid for govt jobs?
+    - why choose this course?
+    - importance of computer course
+
+- intent: ask_course_scope
+  examples: |
+    - scope of O level
+    - future after CCC
+    - is there a good career after O level?
+    - value of this course in market
+    - demand for O level professionals
+    - scope of digital literacy courses
+
+- intent: ask_course_mode
+  examples: |
+    - is the course online or offline?
+    - mode of classes
+    - do I have to attend daily?
+    - distance learning available?
+    - can I do it from home?
+    - is it a regular course?
+    - study mode
+
+- intent: ask_course_schedule
+  examples: |
+    - when do classes start?
+    - class timings
+    - batch schedule
+    - course calendar
+    - exam schedule
+    - when is the next batch?
+    - academic calendar

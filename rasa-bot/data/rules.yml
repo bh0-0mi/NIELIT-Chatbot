@@ -1,0 +1,171 @@
+version: "3.1"
+
+rules:
+# --- BASICS ---
+- rule: Say goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- rule: Bot Challenge
+  steps:
+    - intent: bot_challenge
+    - action: utter_iamabot
+
+- rule: Fallback
+  steps:
+    - intent: nlu_fallback
+    - action: utter_nlu_fallback
+
+# --- CCC RULES ---
+- rule: Respond to CCC syllabus
+  steps:
+    - intent: ask_ccc_syllabus
+    - action: utter_ask_ccc_syllabus
+
+- rule: Respond to CCC detailed syllabus
+  steps:
+    - intent: ask_ccc_detailed_syllabus
+    - action: utter_ask_ccc_detailed_syllabus
+
+- rule: Respond to CCC fee
+  steps:
+    - intent: ask_ccc_fee
+    - action: utter_ask_ccc_fee
+
+- rule: Respond to CCC Duration (FIXED)
+  steps:
+    - intent: ask_ccc_duration
+    - action: utter_ask_ccc_duration
+
+- rule: Respond to CCC Certification (FIXED)
+  steps:
+    - intent: ask_ccc_certification
+    - action: utter_ask_ccc_certification
+
+- rule: Respond to CCC registration fee
+  steps:
+    - intent: ask_ccc_registration_fee
+    - action: utter_ask_ccc_registration_fee
+
+- rule: Respond to CCC exam fee
+  steps:
+    - intent: ask_ccc_exam_fee
+    - action: utter_ask_ccc_exam_fee
+
+- rule: Respond to CCC complete fee
+  steps:
+    - intent: ask_ccc_complete_fee
+    - action: utter_ask_ccc_complete_fee
+
+- rule: Respond to CCC job roles
+  steps:
+    - intent: ask_ccc_job_roles
+    - action: utter_ask_ccc_job_roles
+
+- rule: Respond to CCC certificate validity
+  steps:
+    - intent: ask_ccc_certificate_validity
+    - action: utter_ask_ccc_certificate_validity
+
+# --- O LEVEL RULES ---
+- rule: Respond to O Level syllabus
+  steps:
+    - intent: ask_olevel_syllabus
+    - action: utter_ask_olevel_syllabus
+
+- rule: Respond to O Level detailed syllabus
+  steps:
+    - intent: ask_olevel_detailed_syllabus
+    - action: utter_ask_olevel_detailed_syllabus
+
+- rule: Respond to O Level fee
+  steps:
+    - intent: ask_olevel_fee
+    - action: utter_ask_olevel_fee
+
+- rule: Respond to O Level Duration (FIXED)
+  steps:
+    - intent: ask_olevel_duration
+    - action: utter_ask_olevel_duration
+
+- rule: Respond to O Level Certification (FIXED)
+  steps:
+    - intent: ask_olevel_certification
+    - action: utter_ask_olevel_certification
+
+- rule: Respond to O Level registration fee
+  steps:
+    - intent: ask_olevel_registration_fee
+    - action: utter_ask_olevel_registration_fee
+
+- rule: Respond to O Level examination fee
+  steps:
+    - intent: ask_olevel_examination_fee
+    - action: utter_ask_olevel_examination_fee
+
+- rule: Respond to O Level complete fee
+  steps:
+    - intent: ask_olevel_complete_fee
+    - action: utter_ask_olevel_complete_fee
+
+- rule: Respond to O Level job roles
+  steps:
+    - intent: ask_olevel_job_roles
+    - action: utter_ask_olevel_job_roles
+
+- rule: Respond to O Level certificate validity
+  steps:
+    - intent: ask_olevel_certificate_validity
+    - action: utter_ask_olevel_certificate_validity
+
+# --- GENERAL RULES ---
+- rule: respond to course comparison
+  steps:
+    - intent: ask_course_comparison
+    - action: utter_ask_course_comparison
+
+- rule: respond to course benefits
+  steps:
+    - intent: ask_course_benefits
+    - action: utter_ask_course_benefits
+
+- rule: respond to course scope
+  steps:
+    - intent: ask_course_scope
+    - action: utter_ask_course_scope
+
+- rule: respond to course selection help
+  steps:
+    - intent: ask_course_selection
+    - action: utter_ask_choose_course
+
+- rule: respond to course mode inquiry
+  steps:
+    - intent: ask_course_mode
+    - action: utter_ask_course_mode
+
+- rule: respond to admission process
+  steps:
+    - intent: ask_admission
+    - action: utter_ask_admission
+
+- rule: respond to certification inquiry
+  steps:
+    - intent: ask_certification
+    - action: utter_ask_certification
+
+- rule: respond to available courses
+  steps:
+    - intent: ask_available_courses
+    - action: utter_ask_available_courses
+
+- rule: respond to course duration (General)
+  steps:
+    - intent: ask_course_duration
+    - action: utter_ask_course_duration
+
+- rule: respond to course schedule
+  steps:
+    - intent: ask_course_schedule
+    - action: utter_ask_course_schedule

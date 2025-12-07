@@ -1,0 +1,79 @@
+version: "3.1"
+
+nlu:
+# -------------------------------------------------------------------------
+# MISSING INTENTS (Fixes 'intent not found' warnings)
+# -------------------------------------------------------------------------
+
+- intent: ask_ccc_certificate_validity
+  examples: |
+    - is CCC certificate valid for lifetime?
+    - validity of CCC certificate
+    - does CCC certificate expire?
+    - how long is CCC certificate valid?
+    - CCC certificate validity period
+
+- intent: ask_olevel_certificate_validity
+  examples: |
+    - is O Level certificate valid for govt jobs?
+    - validity of O Level certificate
+    - O Level certificate expiration
+    - value of NIELIT O level certificate
+    - is O level recognized?
+
+- intent: ask_course_duration
+  examples: |
+    - duration of courses
+    - how long are the courses?
+    - time period for completion
+    - course length
+    - how many months is the course?
+
+- intent: ask_course_comparison
+  examples: |
+    - difference between CCC and O Level
+    - compare CCC and O level
+    - which is better CCC or O Level?
+    - CCC vs O Level
+    - O Level vs CCC
+    - difference in syllabus of CCC and O level
+    - should I do CCC or O Level?
+
+- intent: ask_course_benefits
+  examples: |
+    - benefits of NIELIT courses
+    - why should I join NIELIT?
+    - advantage of doing O level
+    - value of CCC certificate
+    - is NIELIT certificate valid for govt jobs?
+    - why choose this course?
+    - importance of computer course
+
+- intent: ask_course_scope
+  examples: |
+    - scope of O level
+    - future after CCC
+    - is there a good career after O level?
+    - value of this course in market
+    - demand for O level professionals
+    - scope of digital literacy courses
+
+- intent: ask_course_mode
+  examples: |
+    - is the course online or offline?
+    - mode of classes
+    - do I have to attend daily?
+    - distance learning available?
+    - can I do it from home?
+    - is it a regular course?
+    - study mode
+
+- intent: ask_course_schedule
+  examples: |
+    - when do classes start?
+    - class timings
+    - batch schedule
+    - course calendar
+    - exam schedule
+    - when is the next batch?
+    - academic calendar

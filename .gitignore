@@ -1,0 +1,23 @@
+--- Node / Web ---
+
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+build/
+dist/
+.DS_Store
+
+--- Python / Rasa ---
+
+pycache/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.rasa/
+models/
+results/
+*.db
+*.log

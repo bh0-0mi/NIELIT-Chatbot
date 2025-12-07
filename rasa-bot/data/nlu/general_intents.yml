@@ -1,0 +1,31 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hello
+    - hi
+    - good morning
+    - hey
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+
+- intent: ask_admission
+  examples: |
+    - how do I take admission?
+    - tell me the admission process
+    - how to apply for a course?
+
+- intent: ask_fee_details
+  examples: |
+    - what are the fees?
+    - tell me about the course fees
+    - how much does it cost?
+
+- intent: nlu_fallback
+  examples: |
+    - asdfgh
+    - I don't understand 

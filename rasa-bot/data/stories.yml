@@ -1,0 +1,237 @@
+version: "3.1"
+
+stories:
+# Basic interaction stories
+- story: greet and goodbye
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: bot challenge
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- story: fallback path
+  steps:
+  - intent: nlu_fallback
+  - action: utter_nlu_fallback
+
+# General course inquiry stories
+- story: ask about available courses
+  steps:
+  - intent: ask_available_courses
+  - action: utter_ask_available_courses
+  - intent: ask_course_selection
+  - action: utter_ask_choose_course
+
+- story: greet and ask courses
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_available_courses
+  - action: utter_ask_available_courses
+
+- story: greet and choose course
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_course_selection
+  - action: utter_ask_choose_course
+
+- story: course comparison path
+  steps:
+  - intent: ask_course_comparison
+  - action: utter_ask_course_comparison
+  - intent: ask_course_benefits
+  - action: utter_ask_course_benefits
+  - intent: ask_course_scope
+  - action: utter_ask_course_scope
+  - intent: ask_course_selection
+  - action: utter_ask_choose_course
+
+- story: career guidance path
+  steps:
+  - intent: ask_course_scope
+  - action: utter_ask_course_scope
+  - intent: ask_course_benefits
+  - action: utter_ask_course_benefits
+  - intent: ask_course_selection
+  - action: utter_ask_choose_course
+  - intent: ask_course_mode
+  - action: utter_ask_course_mode
+
+# CCC Course Stories
+- story: CCC course inquiry flow
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_ccc_about
+  - action: utter_ask_ccc_about
+  - intent: ask_ccc_syllabus
+  - action: utter_ask_ccc_syllabus
+  - intent: ask_ccc_fee
+  - action: utter_ask_ccc_fee
+  - intent: goodbye
+  - action: utter_goodbye
+
+# FIXED: Renamed ask_ccc_module_topics -> ask_ccc_topic_details
+- story: CCC module and study material path
+  steps:
+  - intent: ask_ccc_topic_details
+  - action: utter_ask_ccc_topic_details
+  - intent: ask_ccc_study_material
+  - action: utter_ask_ccc_study_material
+
+- story: CCC exam details path
+  steps:
+  - intent: ask_ccc_exam
+  - action: utter_ask_ccc_exam
+  - intent: ask_ccc_certificate_validity
+  - action: utter_ask_ccc_certificate_validity
+
+- story: CCC detailed syllabus path
+  steps:
+  - intent: ask_ccc_detailed_syllabus
+  - action: utter_ask_ccc_detailed_syllabus
+
+- story: CCC fee inquiry
+  steps:
+  - intent: ask_ccc_fee
+  - action: utter_ask_ccc_fee
+
+- story: CCC exam pattern
+  steps:
+  - intent: ask_ccc_exam
+  - action: utter_ask_ccc_exam
+
+- story: CCC eligibility
+  steps:
+  - intent: ask_ccc_eligibility
+  - action: utter_ask_ccc_eligibility
+
+- story: CCC job roles
+  steps:
+  - intent: ask_ccc_job_roles
+  - action: utter_ask_ccc_job_roles
+
+# O Level Course Stories
+- story: O Level course inquiry flow
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_olevel_about
+  - action: utter_ask_olevel_about
+  - intent: ask_olevel_syllabus
+  - action: utter_ask_olevel_syllabus
+  - intent: ask_olevel_fee
+  - action: utter_ask_olevel_fee
+  - intent: goodbye
+  - action: utter_goodbye
+
+# FIXED: Renamed ask_olevel_module_topics -> ask_olevel_topic_details
+- story: O-Level module and study material path
+  steps:
+  - intent: ask_olevel_topic_details
+  - action: utter_ask_olevel_topic_details
+  - intent: ask_olevel_study_material
+  - action: utter_ask_olevel_study_material
+
+- story: O Level detailed syllabus path
+  steps:
+  - intent: ask_olevel_detailed_syllabus
+  - action: utter_ask_olevel_detailed_syllabus
+
+- story: O Level fee inquiry
+  steps:
+  - intent: ask_olevel_fee
+  - action: utter_ask_olevel_fee
+
+- story: O Level exam pattern
+  steps:
+  - intent: ask_olevel_exam
+  - action: utter_ask_olevel_exam
+
+- story: O Level eligibility
+  steps:
+  - intent: ask_olevel_eligibility
+  - action: utter_ask_olevel_eligibility
+
+- story: O Level job roles
+  steps:
+  - intent: ask_olevel_job_roles
+  - action: utter_ask_olevel_job_roles
+
+# Cross-course comparison stories
+- story: course comparison flow
+  steps:
+  - intent: ask_ccc_about
+  - action: utter_ask_ccc_about
+  - intent: ask_olevel_about
+  - action: utter_ask_olevel_about
+  - intent: ask_ccc_fee
+  - action: utter_ask_ccc_fee
+  - intent: ask_olevel_fee
+  - action: utter_ask_olevel_fee
+
+- story: fee inquiry path
+  steps:
+  - intent: ask_ccc_fee
+  - action: utter_ask_ccc_fee
+  - intent: ask_ccc_complete_fee
+  - action: utter_ask_ccc_complete_fee
+  - intent: ask_olevel_fee
+  - action: utter_ask_olevel_fee
+  - intent: ask_olevel_complete_fee
+  - action: utter_ask_olevel_complete_fee
+
+- story: admission process path
+  steps:
+  - intent: ask_admission
+  - action: utter_ask_admission
+  - intent: ask_ccc_eligibility
+  - action: utter_ask_ccc_eligibility
+  - intent: ask_olevel_eligibility
+  - action: utter_ask_olevel_eligibility
+  - intent: ask_course_mode
+  - action: utter_ask_course_mode
+
+- story: syllabus inquiry path
+  steps:
+  - intent: ask_ccc_syllabus
+  - action: utter_ask_ccc_syllabus
+  - intent: ask_ccc_topic_details
+  - action: utter_ask_ccc_topic_details
+  - intent: ask_olevel_syllabus
+  - action: utter_ask_olevel_syllabus
+  - intent: ask_olevel_topic_details
+  - action: utter_ask_olevel_topic_details
+
+- story: study material path
+  steps:
+  - intent: ask_ccc_study_material
+  - action: utter_ask_ccc_study_material
+  - intent: ask_olevel_study_material
+  - action: utter_ask_olevel_study_material
+  - intent: ask_course_mode
+  - action: utter_ask_course_mode
+
+- story: certificate information path
+  steps:
+  - intent: ask_certification
+  - action: utter_ask_certification
+  - intent: ask_ccc_certificate_validity
+  - action: utter_ask_ccc_certificate_validity
+  - intent: ask_olevel_certificate_validity
+  - action: utter_ask_olevel_certificate_validity
+
+- story: job prospects path
+  steps:
+  - intent: ask_ccc_job_roles
+  - action: utter_ask_ccc_job_roles
+  - intent: ask_olevel_job_roles
+  - action: utter_ask_olevel_job_roles
+  - intent: ask_course_scope
+  - action: utter_ask_course_scope
